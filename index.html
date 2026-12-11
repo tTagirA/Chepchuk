@@ -18,93 +18,17 @@
 
   <nav class="app__nav" aria-label="Навигация">
     <ul>
-      <li><a href="#tickets-title" class="nav-link">Тикеты</a></li>
-      <li><a href="#users-title" class="nav-link">Пользователи</a></li>
-      <li><a href="#comments-title" class="nav-link">Комментарии</a></li>
+      <li><a href="#tickets-title">Тикеты</a></li>
+      <li><a href="#users-title">Пользователи</a></li>
+      <li><a href="#comments-title">Комментарии</a></li>
     </ul>
   </nav>
 
-  <main class="app__main" id="app-main">
-    <!-- Панель фильтров (п. 2.4) -->
-    <section class="filters" aria-label="Фильтры">
-      <form class="filters__form" id="filter-form">
-        <div class="filter-group">
-          <label for="search">Поиск</label>
-          <input type="text" id="search" name="search" placeholder="Название тикета..." />
-        </div>
-        
-        <div class="filter-group">
-          <label for="status">Статус</label>
-          <div class="select-wrapper">
-            <select id="status" name="status">
-              <option value="">Все</option>
-              <option value="open">Открыта</option>
-              <option value="in_progress">В работе</option>
-              <option value="resolved">Решена</option>
-            </select>
-          </div>
-        </div>
-
-        <div class="filter-group">
-          <label>Приоритет</label>
-          <div class="checkbox-group">
-            <label class="custom-checkbox">
-              <input type="checkbox" name="priority" value="high" />
-              <span class="checkmark"></span>
-              Высокий
-            </label>
-            <label class="custom-checkbox">
-              <input type="checkbox" name="priority" value="critical" />
-              <span class="checkmark"></span>
-              Критический
-            </label>
-          </div>
-        </div>
-
-        <div class="filter-group">
-          <label>Вид</label>
-          <div class="radio-group">
-            <label class="custom-radio">
-              <input type="radio" name="view" value="table" checked />
-              <span class="radiomark"></span>
-              Таблица
-            </label>
-            <label class="custom-radio">
-              <input type="radio" name="view" value="cards" />
-              <span class="radiomark"></span>
-              Карточки
-            </label>
-          </div>
-        </div>
-
-        <div class="filter-group filter-group--actions">
-          <button type="reset" class="btn btn--reset" id="reset-filters">Сбросить</button>
-        </div>
-      </form>
-    </section>
-
-    <!-- Сюда JS вставит контент -->
-  </main>
+  <main class="app__main" id="app-main"></main>
 
   <footer class="app__footer">
     <p>© 2024 HelpDesk Service Desk</p>
   </footer>
-
-  <!-- Модальное окно (п. 2.5) -->
-  <div class="modal-overlay" id="modal-overlay" aria-hidden="true">
-    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
-      <header class="modal__header">
-        <h2 id="modal-title">Детали тикета</h2>
-        <button class="modal__close" id="modal-close" aria-label="Закрыть">&times;</button>
-      </header>
-      <div class="modal__body" id="modal-body">
-        <!-- Данные вставит JS -->
-      </div>
-      <footer class="modal__footer">
-        <button class="btn btn--primary" id="modal-ok">Понятно</button>
-      </footer>
-    </div>
-  </div>
 
   <script type="module" src="./app.js"></script>
 </body>
