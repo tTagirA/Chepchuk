@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HelpDesk — Service Desk</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body class="app">
+
+  <header class="app__header">
+    <h1>HelpDesk</h1>
+    <address>Оператор: Иван Петров · support@helpdesk.ru</address>
+  </header>
+
+  <nav class="app__nav" aria-label="Навигация">
+    <ul>
+      <li><a href="#tickets-title">Тикеты</a></li>
+      <li><a href="#users-title">Пользователи</a></li>
+      <li><a href="#comments-title">Комментарии</a></li>
+    </ul>
+  </nav>
+
+  <main class="app__main" id="app-main"></main>
+
+  <footer class="app__footer">
+    <p>© 2024 HelpDesk Service Desk</p>
+  </footer>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
